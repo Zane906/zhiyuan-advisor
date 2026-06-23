@@ -1,0 +1,2089 @@
+{
+  "universities": [
+    {
+      "id": "pku",
+      "name": "北京大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 1,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "中国最高学府之一，人文社科理科医学全面顶尖"
+    },
+    {
+      "id": "thu",
+      "name": "清华大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 2,
+      "tags": [
+        "C9",
+        "顶尖",
+        "理工"
+      ],
+      "desc": "中国最高学府之一，工科计算机全球领先"
+    },
+    {
+      "id": "fudan",
+      "name": "复旦大学",
+      "location": "上海",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 3,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "华东五校之一，文理医均衡发展"
+    },
+    {
+      "id": "sjtu",
+      "name": "上海交通大学",
+      "location": "上海",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 4,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "华东五校之一，工科医学实力雄厚"
+    },
+    {
+      "id": "zju",
+      "name": "浙江大学",
+      "location": "浙江杭州",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 5,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "华东五校之一，学科门类齐全，综合实力极强"
+    },
+    {
+      "id": "nju",
+      "name": "南京大学",
+      "location": "江苏南京",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 6,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "华东五校之一，文理基础学科强劲"
+    },
+    {
+      "id": "ustc",
+      "name": "中国科学技术大学",
+      "location": "安徽合肥",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 7,
+      "tags": [
+        "C9",
+        "顶尖",
+        "理工"
+      ],
+      "desc": "华东五校之一，理科研究型顶尖学府"
+    },
+    {
+      "id": "ruc",
+      "name": "中国人民大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 8,
+      "tags": [
+        "C9",
+        "顶尖",
+        "人文社科"
+      ],
+      "desc": "中国人文社会科学最高学府"
+    },
+    {
+      "id": "hku",
+      "name": "哈尔滨工业大学",
+      "location": "黑龙江哈尔滨",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 9,
+      "tags": [
+        "C9",
+        "顶尖",
+        "工科"
+      ],
+      "desc": "C9联盟，航天国防工程王牌"
+    },
+    {
+      "id": "xjtu",
+      "name": "西安交通大学",
+      "location": "陕西西安",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 10,
+      "tags": [
+        "C9",
+        "顶尖",
+        "综合"
+      ],
+      "desc": "C9联盟，电气能动管理学科强势"
+    },
+    {
+      "id": "buaa",
+      "name": "北京航空航天大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 11,
+      "tags": [
+        "985",
+        "国防七子",
+        "航空"
+      ],
+      "desc": "航空航天领域全国第一，计算机软件实力强劲"
+    },
+    {
+      "id": "bit",
+      "name": "北京理工大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 12,
+      "tags": [
+        "985",
+        "国防七子"
+      ],
+      "desc": "国防科技特色，兵器车辆工程优势"
+    },
+    {
+      "id": "bnu",
+      "name": "北京师范大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "师范类",
+      "rank": 13,
+      "tags": [
+        "985",
+        "师范"
+      ],
+      "desc": "中国师范教育最高学府，教育学心理学顶尖"
+    },
+    {
+      "id": "nankai",
+      "name": "南开大学",
+      "location": "天津",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 14,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "周恩来母校，经济数学化学传统强校"
+    },
+    {
+      "id": "tju",
+      "name": "天津大学",
+      "location": "天津",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 15,
+      "tags": [
+        "985",
+        "理工"
+      ],
+      "desc": "中国第一所现代大学，化工建筑精仪王牌"
+    },
+    {
+      "id": "tongji",
+      "name": "同济大学",
+      "location": "上海",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 16,
+      "tags": [
+        "985",
+        "理工",
+        "土木"
+      ],
+      "desc": "土木建筑规划亚洲第一，设计类强势"
+    },
+    {
+      "id": "ecnu",
+      "name": "华东师范大学",
+      "location": "上海",
+      "tier": "985/211/双一流",
+      "type": "师范类",
+      "rank": 17,
+      "tags": [
+        "985",
+        "师范"
+      ],
+      "desc": "教育部直属师范院校，教育学地理学优势"
+    },
+    {
+      "id": "whu",
+      "name": "武汉大学",
+      "location": "湖北武汉",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 18,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "珞珈山上的综合性名校，法学测绘遥感王牌"
+    },
+    {
+      "id": "hust",
+      "name": "华中科技大学",
+      "location": "湖北武汉",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 19,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "机械光电医学全国顶尖，有学在华科美誉"
+    },
+    {
+      "id": "seu",
+      "name": "东南大学",
+      "location": "江苏南京",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 20,
+      "tags": [
+        "985",
+        "综合",
+        "建筑"
+      ],
+      "desc": "建筑土木电子强校，工科实力突出"
+    },
+    {
+      "id": "sysu",
+      "name": "中山大学",
+      "location": "广东广州",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 21,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "华南地区最高学府，医学管理实力强劲"
+    },
+    {
+      "id": "scut",
+      "name": "华南理工大学",
+      "location": "广东广州",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 22,
+      "tags": [
+        "985",
+        "理工"
+      ],
+      "desc": "建筑轻工食品强校，华南工科代表"
+    },
+    {
+      "id": "xmu",
+      "name": "厦门大学",
+      "location": "福建厦门",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 23,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "中国最美大学之一，经济管理海洋化学优势"
+    },
+    {
+      "id": "cqu",
+      "name": "重庆大学",
+      "location": "重庆",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 24,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "建筑土木机械电气强势，西南地区工程名校"
+    },
+    {
+      "id": "sichuan",
+      "name": "四川大学",
+      "location": "四川成都",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 25,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "华西口腔医学院全国第一，文科工科均衡"
+    },
+    {
+      "id": "uestc",
+      "name": "电子科技大学",
+      "location": "四川成都",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 26,
+      "tags": [
+        "985",
+        "电子信息"
+      ],
+      "desc": "电子通信计算机领域王牌，两电一邮之首"
+    },
+    {
+      "id": "nwpu",
+      "name": "西北工业大学",
+      "location": "陕西西安",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 27,
+      "tags": [
+        "985",
+        "国防七子",
+        "航空"
+      ],
+      "desc": "航空宇航航海三航特色，国防科技中坚"
+    },
+    {
+      "id": "lzu",
+      "name": "兰州大学",
+      "location": "甘肃兰州",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 28,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "西北地区最高学府，草学化学大气科学优势"
+    },
+    {
+      "id": "jlu",
+      "name": "吉林大学",
+      "location": "吉林长春",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 29,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "东北地区综合大学，学科门类齐全"
+    },
+    {
+      "id": "neu",
+      "name": "东北大学",
+      "location": "辽宁沈阳",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 30,
+      "tags": [
+        "985",
+        "理工"
+      ],
+      "desc": "自动化冶金矿业强校，控制科学全国顶尖"
+    },
+    {
+      "id": "csu",
+      "name": "中南大学",
+      "location": "湖南长沙",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 31,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "湘雅医学院全国知名，材料土木矿业强校"
+    },
+    {
+      "id": "hnu",
+      "name": "湖南大学",
+      "location": "湖南长沙",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 32,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "千年学府岳麓书院所在地，土木机械优势"
+    },
+    {
+      "id": "dlut",
+      "name": "大连理工大学",
+      "location": "辽宁大连",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 33,
+      "tags": [
+        "985",
+        "理工"
+      ],
+      "desc": "力学水利化工管理强势，东北工科重镇"
+    },
+    {
+      "id": "ouc",
+      "name": "中国海洋大学",
+      "location": "山东青岛",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 34,
+      "tags": [
+        "985",
+        "综合",
+        "海洋"
+      ],
+      "desc": "海洋水产科学全国第一，特色鲜明"
+    },
+    {
+      "id": "nwafu",
+      "name": "西北农林科技大学",
+      "location": "陕西杨凌",
+      "tier": "985/211/双一流",
+      "type": "农林类",
+      "rank": 35,
+      "tags": [
+        "985",
+        "农林"
+      ],
+      "desc": "农林水学科最全，葡萄酒专业全国独家"
+    },
+    {
+      "id": "muc",
+      "name": "中央民族大学",
+      "location": "北京",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 36,
+      "tags": [
+        "985",
+        "民族"
+      ],
+      "desc": "民族学人类学全国顶尖，文科优势明显"
+    },
+    {
+      "id": "sdu",
+      "name": "山东大学",
+      "location": "山东济南",
+      "tier": "985/211/双一流",
+      "type": "综合类",
+      "rank": 37,
+      "tags": [
+        "985",
+        "综合"
+      ],
+      "desc": "学科门类齐全，数学中文医学实力雄厚"
+    },
+    {
+      "id": "hitwh",
+      "name": "哈尔滨工业大学(威海)",
+      "location": "山东威海",
+      "tier": "985/211/双一流",
+      "type": "理工类",
+      "rank": 38,
+      "tags": [
+        "985",
+        "校区"
+      ],
+      "desc": "哈工大威海校区，分数相对本部较低"
+    },
+    {
+      "id": "bupt",
+      "name": "北京邮电大学",
+      "location": "北京",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 39,
+      "tags": [
+        "211",
+        "电子信息"
+      ],
+      "desc": "两电一邮成员，通信计算机就业极好"
+    },
+    {
+      "id": "bjtu",
+      "name": "北京交通大学",
+      "location": "北京",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 40,
+      "tags": [
+        "211",
+        "交通"
+      ],
+      "desc": "交通运输工程全国领先，信息系统优势"
+    },
+    {
+      "id": "xdu",
+      "name": "西安电子科技大学",
+      "location": "陕西西安",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 41,
+      "tags": [
+        "211",
+        "两电一邮"
+      ],
+      "desc": "电子信息密码学通信全国领先"
+    },
+    {
+      "id": "suda",
+      "name": "苏州大学",
+      "location": "江苏苏州",
+      "tier": "211/双一流",
+      "type": "综合类",
+      "rank": 42,
+      "tags": [
+        "211",
+        "综合"
+      ],
+      "desc": "材料医学纳米科技优势，地理位置优越"
+    },
+    {
+      "id": "zzu",
+      "name": "郑州大学",
+      "location": "河南郑州",
+      "tier": "211/双一流",
+      "type": "综合类",
+      "rank": 43,
+      "tags": [
+        "211",
+        "综合"
+      ],
+      "desc": "河南最高学府，在校生全国最多"
+    },
+    {
+      "id": "jnu",
+      "name": "暨南大学",
+      "location": "广东广州",
+      "tier": "211/双一流",
+      "type": "综合类",
+      "rank": 44,
+      "tags": [
+        "211",
+        "综合",
+        "华侨"
+      ],
+      "desc": "华侨最高学府，新闻经济管理优势"
+    },
+    {
+      "id": "sztu",
+      "name": "深圳大学",
+      "location": "广东深圳",
+      "tier": "普通本科",
+      "type": "综合类",
+      "rank": 45,
+      "tags": [
+        "综合",
+        "特区"
+      ],
+      "desc": "深圳特区窗口大学，就业前景极好"
+    },
+    {
+      "id": "gdut",
+      "name": "广东工业大学",
+      "location": "广东广州",
+      "tier": "普通本科",
+      "type": "理工类",
+      "rank": 46,
+      "tags": [
+        "理工"
+      ],
+      "desc": "广东省属工科强校，机械自动化优势"
+    },
+    {
+      "id": "swjtu",
+      "name": "西南交通大学",
+      "location": "四川成都",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 47,
+      "tags": [
+        "211",
+        "交通"
+      ],
+      "desc": "中国轨道交通第一校，土木机械强势"
+    },
+    {
+      "id": "wut",
+      "name": "武汉理工大学",
+      "location": "湖北武汉",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 48,
+      "tags": [
+        "211",
+        "理工"
+      ],
+      "desc": "材料船舶汽车三大行业特色"
+    },
+    {
+      "id": "njust",
+      "name": "南京理工大学",
+      "location": "江苏南京",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 49,
+      "tags": [
+        "211",
+        "国防七子"
+      ],
+      "desc": "兵器科学与技术全国顶尖，工科强校"
+    },
+    {
+      "id": "hhu",
+      "name": "河海大学",
+      "location": "江苏南京",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 50,
+      "tags": [
+        "211",
+        "水利"
+      ],
+      "desc": "水利工程全国第一，土木环境优势"
+    },
+    {
+      "id": "scnu",
+      "name": "华南师范大学",
+      "location": "广东广州",
+      "tier": "211/双一流",
+      "type": "师范类",
+      "rank": 51,
+      "tags": [
+        "211",
+        "师范"
+      ],
+      "desc": "广东师范最高学府，心理学光电优势"
+    },
+    {
+      "id": "ccnu",
+      "name": "华中师范大学",
+      "location": "湖北武汉",
+      "tier": "211/双一流",
+      "type": "师范类",
+      "rank": 52,
+      "tags": [
+        "211",
+        "师范"
+      ],
+      "desc": "教育部直属师范院校，政治学历史学强"
+    },
+    {
+      "id": "shu",
+      "name": "上海大学",
+      "location": "上海",
+      "tier": "211/双一流",
+      "type": "综合类",
+      "rank": 53,
+      "tags": [
+        "211",
+        "综合"
+      ],
+      "desc": "上海市属工科综合大学"
+    },
+    {
+      "id": "ynu",
+      "name": "云南大学",
+      "location": "云南昆明",
+      "tier": "211/双一流",
+      "type": "综合类",
+      "rank": 54,
+      "tags": [
+        "211",
+        "综合"
+      ],
+      "desc": "西南地区综合性名校，生态学民族学优势"
+    },
+    {
+      "id": "snnu",
+      "name": "陕西师范大学",
+      "location": "陕西西安",
+      "tier": "211/双一流",
+      "type": "师范类",
+      "rank": 55,
+      "tags": [
+        "211",
+        "师范"
+      ],
+      "desc": "教育部直属六大师范之一"
+    },
+    {
+      "id": "hunnu",
+      "name": "湖南师范大学",
+      "location": "湖南长沙",
+      "tier": "211/双一流",
+      "type": "师范类",
+      "rank": 56,
+      "tags": [
+        "211",
+        "师范"
+      ],
+      "desc": "省属师范强校，外语生物教育优势"
+    },
+    {
+      "id": "njupt",
+      "name": "南京邮电大学",
+      "location": "江苏南京",
+      "tier": "双一流",
+      "type": "理工类",
+      "rank": 57,
+      "tags": [
+        "双一流",
+        "电子信息"
+      ],
+      "desc": "通信电子计算机优势，就业质量高"
+    },
+    {
+      "id": "bjut",
+      "name": "北京工业大学",
+      "location": "北京",
+      "tier": "211/双一流",
+      "type": "理工类",
+      "rank": 58,
+      "tags": [
+        "211",
+        "理工"
+      ],
+      "desc": "北京市属工科强校，土木环境光学优势"
+    },
+    {
+      "id": "cqupt",
+      "name": "重庆邮电大学",
+      "location": "重庆",
+      "tier": "普通本科",
+      "type": "理工类",
+      "rank": 59,
+      "tags": [
+        "电子信息"
+      ],
+      "desc": "信息通信人才培养重镇，IT就业好"
+    },
+    {
+      "id": "nnu",
+      "name": "南京师范大学",
+      "location": "江苏南京",
+      "tier": "211/双一流",
+      "type": "师范类",
+      "rank": 60,
+      "tags": [
+        "211",
+        "师范"
+      ],
+      "desc": "地理学生命科学教育学优势"
+    },
+    {
+      "id": "fjnu",
+      "name": "福建师范大学",
+      "location": "福建福州",
+      "tier": "普通本科",
+      "type": "师范类",
+      "rank": 61,
+      "tags": [
+        "师范"
+      ],
+      "desc": "省属师范强校，文科实力突出"
+    },
+    {
+      "id": "yzu",
+      "name": "扬州大学",
+      "location": "江苏扬州",
+      "tier": "普通本科",
+      "type": "综合类",
+      "rank": 62,
+      "tags": [
+        "综合"
+      ],
+      "desc": "兽医学全国领先，综合实力突出"
+    }
+  ],
+  "provinces": [
+    "北京",
+    "上海",
+    "广东",
+    "浙江",
+    "河南",
+    "山东",
+    "江苏",
+    "湖北",
+    "四川",
+    "湖南",
+    "河北",
+    "陕西",
+    "重庆"
+  ],
+  "admission_scores": {
+    "北京_物理类_2024": [
+      {
+        "univ_id": "thu",
+        "min_score": 698,
+        "min_rank": 100,
+        "avg_score": 700
+      },
+      {
+        "univ_id": "pku",
+        "min_score": 696,
+        "min_rank": 120,
+        "avg_score": 698
+      },
+      {
+        "univ_id": "buaa",
+        "min_score": 675,
+        "min_rank": 1500,
+        "avg_score": 678
+      },
+      {
+        "univ_id": "bit",
+        "min_score": 672,
+        "min_rank": 1800,
+        "avg_score": 674
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 671,
+        "min_rank": 2000,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "bnu",
+        "min_score": 668,
+        "min_rank": 2500,
+        "avg_score": 670
+      },
+      {
+        "univ_id": "bupt",
+        "min_score": 660,
+        "min_rank": 3500,
+        "avg_score": 663
+      }
+    ],
+    "北京_物理类_2025": [
+      {
+        "univ_id": "thu",
+        "min_score": 700,
+        "min_rank": 90,
+        "avg_score": 702
+      },
+      {
+        "univ_id": "pku",
+        "min_score": 698,
+        "min_rank": 110,
+        "avg_score": 700
+      },
+      {
+        "univ_id": "buaa",
+        "min_score": 677,
+        "min_rank": 1400,
+        "avg_score": 680
+      },
+      {
+        "univ_id": "bit",
+        "min_score": 674,
+        "min_rank": 1700,
+        "avg_score": 676
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 673,
+        "min_rank": 1900,
+        "avg_score": 675
+      }
+    ],
+    "北京_历史类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 50,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 60,
+        "avg_score": 689
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 670,
+        "min_rank": 400,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "bnu",
+        "min_score": 660,
+        "min_rank": 700,
+        "avg_score": 663
+      },
+      {
+        "univ_id": "nankai",
+        "min_score": 655,
+        "min_rank": 900,
+        "avg_score": 658
+      }
+    ],
+    "北京_历史类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 45,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 55,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 672,
+        "min_rank": 380,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "bnu",
+        "min_score": 662,
+        "min_rank": 680,
+        "avg_score": 665
+      }
+    ],
+    "广东_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 689,
+        "min_rank": 85,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 688,
+        "min_rank": 95,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 680,
+        "min_rank": 300,
+        "avg_score": 683
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 680,
+        "min_rank": 290,
+        "avg_score": 683
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 675,
+        "min_rank": 500,
+        "avg_score": 678
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 672,
+        "min_rank": 650,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "ustc",
+        "min_score": 670,
+        "min_rank": 750,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 668,
+        "min_rank": 850,
+        "avg_score": 671
+      },
+      {
+        "univ_id": "sysu",
+        "min_score": 655,
+        "min_rank": 2000,
+        "avg_score": 658
+      },
+      {
+        "univ_id": "scut",
+        "min_score": 647,
+        "min_rank": 3000,
+        "avg_score": 650
+      },
+      {
+        "univ_id": "jnu",
+        "min_score": 630,
+        "min_rank": 5000,
+        "avg_score": 633
+      },
+      {
+        "univ_id": "sztu",
+        "min_score": 610,
+        "min_rank": 8000,
+        "avg_score": 614
+      },
+      {
+        "univ_id": "gdut",
+        "min_score": 580,
+        "min_rank": 15000,
+        "avg_score": 585
+      },
+      {
+        "univ_id": "scnu",
+        "min_score": 595,
+        "min_rank": 12000,
+        "avg_score": 599
+      }
+    ],
+    "广东_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 691,
+        "min_rank": 80,
+        "avg_score": 694
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 690,
+        "min_rank": 90,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 682,
+        "min_rank": 280,
+        "avg_score": 685
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 682,
+        "min_rank": 275,
+        "avg_score": 685
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 677,
+        "min_rank": 480,
+        "avg_score": 680
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 674,
+        "min_rank": 630,
+        "avg_score": 677
+      },
+      {
+        "univ_id": "ustc",
+        "min_score": 672,
+        "min_rank": 730,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "sysu",
+        "min_score": 658,
+        "min_rank": 1850,
+        "avg_score": 661
+      },
+      {
+        "univ_id": "scut",
+        "min_score": 650,
+        "min_rank": 2800,
+        "avg_score": 653
+      }
+    ],
+    "广东_历史类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 662,
+        "min_rank": 35,
+        "avg_score": 665
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 661,
+        "min_rank": 40,
+        "avg_score": 664
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 648,
+        "min_rank": 200,
+        "avg_score": 651
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 647,
+        "min_rank": 220,
+        "avg_score": 650
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 646,
+        "min_rank": 240,
+        "avg_score": 649
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 641,
+        "min_rank": 350,
+        "avg_score": 644
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 638,
+        "min_rank": 400,
+        "avg_score": 641
+      },
+      {
+        "univ_id": "sysu",
+        "min_score": 618,
+        "min_rank": 1200,
+        "avg_score": 622
+      },
+      {
+        "univ_id": "jnu",
+        "min_score": 610,
+        "min_rank": 1800,
+        "avg_score": 614
+      },
+      {
+        "univ_id": "scut",
+        "min_score": 603,
+        "min_rank": 2400,
+        "avg_score": 607
+      }
+    ],
+    "广东_历史类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 664,
+        "min_rank": 32,
+        "avg_score": 667
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 663,
+        "min_rank": 38,
+        "avg_score": 666
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 650,
+        "min_rank": 190,
+        "avg_score": 653
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 649,
+        "min_rank": 210,
+        "avg_score": 652
+      },
+      {
+        "univ_id": "sysu",
+        "min_score": 621,
+        "min_rank": 1150,
+        "avg_score": 625
+      }
+    ],
+    "浙江_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 699,
+        "min_rank": 80,
+        "avg_score": 702
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 698,
+        "min_rank": 90,
+        "avg_score": 701
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 674,
+        "min_rank": 600,
+        "avg_score": 678
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 681,
+        "min_rank": 350,
+        "avg_score": 684
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 682,
+        "min_rank": 340,
+        "avg_score": 685
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 671,
+        "min_rank": 700,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "ustc",
+        "min_score": 670,
+        "min_rank": 750,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 668,
+        "min_rank": 850,
+        "avg_score": 671
+      },
+      {
+        "univ_id": "buaa",
+        "min_score": 665,
+        "min_rank": 1000,
+        "avg_score": 668
+      }
+    ],
+    "浙江_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 701,
+        "min_rank": 75,
+        "avg_score": 704
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 700,
+        "min_rank": 85,
+        "avg_score": 703
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 676,
+        "min_rank": 580,
+        "avg_score": 680
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 683,
+        "min_rank": 330,
+        "avg_score": 686
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 684,
+        "min_rank": 320,
+        "avg_score": 687
+      }
+    ],
+    "浙江_历史类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 672,
+        "min_rank": 40,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 671,
+        "min_rank": 45,
+        "avg_score": 674
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 658,
+        "min_rank": 200,
+        "avg_score": 661
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 657,
+        "min_rank": 220,
+        "avg_score": 660
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 656,
+        "min_rank": 235,
+        "avg_score": 659
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 650,
+        "min_rank": 350,
+        "avg_score": 653
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 645,
+        "min_rank": 500,
+        "avg_score": 648
+      }
+    ],
+    "浙江_历史类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 674,
+        "min_rank": 38,
+        "avg_score": 677
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 673,
+        "min_rank": 42,
+        "avg_score": 676
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 660,
+        "min_rank": 190,
+        "avg_score": 663
+      }
+    ],
+    "河南_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 95,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 100,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 676,
+        "min_rank": 500,
+        "avg_score": 679
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 677,
+        "min_rank": 480,
+        "avg_score": 680
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 670,
+        "min_rank": 800,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 668,
+        "min_rank": 900,
+        "avg_score": 671
+      },
+      {
+        "univ_id": "ustc",
+        "min_score": 667,
+        "min_rank": 950,
+        "avg_score": 670
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 665,
+        "min_rank": 1100,
+        "avg_score": 668
+      },
+      {
+        "univ_id": "zzu",
+        "min_score": 615,
+        "min_rank": 9000,
+        "avg_score": 620
+      }
+    ],
+    "河南_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 90,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 95,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 678,
+        "min_rank": 480,
+        "avg_score": 681
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 679,
+        "min_rank": 460,
+        "avg_score": 682
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 672,
+        "min_rank": 780,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "zzu",
+        "min_score": 618,
+        "min_rank": 8700,
+        "avg_score": 623
+      }
+    ],
+    "河南_历史类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 658,
+        "min_rank": 30,
+        "avg_score": 661
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 657,
+        "min_rank": 35,
+        "avg_score": 660
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 643,
+        "min_rank": 250,
+        "avg_score": 646
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 642,
+        "min_rank": 270,
+        "avg_score": 645
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 638,
+        "min_rank": 350,
+        "avg_score": 641
+      },
+      {
+        "univ_id": "sysu",
+        "min_score": 618,
+        "min_rank": 1000,
+        "avg_score": 622
+      },
+      {
+        "univ_id": "zzu",
+        "min_score": 585,
+        "min_rank": 5000,
+        "avg_score": 590
+      }
+    ],
+    "河南_历史类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 660,
+        "min_rank": 28,
+        "avg_score": 663
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 659,
+        "min_rank": 32,
+        "avg_score": 662
+      },
+      {
+        "univ_id": "ruc",
+        "min_score": 645,
+        "min_rank": 240,
+        "avg_score": 648
+      },
+      {
+        "univ_id": "zzu",
+        "min_score": 588,
+        "min_rank": 4800,
+        "avg_score": 593
+      }
+    ],
+    "山东_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 689,
+        "min_rank": 90,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 688,
+        "min_rank": 100,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 678,
+        "min_rank": 400,
+        "avg_score": 681
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 679,
+        "min_rank": 380,
+        "avg_score": 682
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 672,
+        "min_rank": 700,
+        "avg_score": 675
+      },
+      {
+        "univ_id": "sdu",
+        "min_score": 635,
+        "min_rank": 5000,
+        "avg_score": 639
+      },
+      {
+        "univ_id": "ouc",
+        "min_score": 625,
+        "min_rank": 6500,
+        "avg_score": 629
+      }
+    ],
+    "山东_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 691,
+        "min_rank": 85,
+        "avg_score": 694
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 690,
+        "min_rank": 95,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "sdu",
+        "min_score": 638,
+        "min_rank": 4800,
+        "avg_score": 642
+      }
+    ],
+    "江苏_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 100,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 110,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 668,
+        "min_rank": 800,
+        "avg_score": 672
+      },
+      {
+        "univ_id": "seu",
+        "min_score": 655,
+        "min_rank": 2000,
+        "avg_score": 659
+      },
+      {
+        "univ_id": "suda",
+        "min_score": 640,
+        "min_rank": 3500,
+        "avg_score": 644
+      },
+      {
+        "univ_id": "njust",
+        "min_score": 645,
+        "min_rank": 3000,
+        "avg_score": 649
+      },
+      {
+        "univ_id": "hhu",
+        "min_score": 638,
+        "min_rank": 4000,
+        "avg_score": 642
+      }
+    ],
+    "江苏_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 95,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 105,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "nju",
+        "min_score": 670,
+        "min_rank": 780,
+        "avg_score": 674
+      },
+      {
+        "univ_id": "seu",
+        "min_score": 658,
+        "min_rank": 1900,
+        "avg_score": 662
+      }
+    ],
+    "湖北_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 687,
+        "min_rank": 90,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 686,
+        "min_rank": 100,
+        "avg_score": 689
+      },
+      {
+        "univ_id": "whu",
+        "min_score": 655,
+        "min_rank": 2000,
+        "avg_score": 659
+      },
+      {
+        "univ_id": "hust",
+        "min_score": 658,
+        "min_rank": 1800,
+        "avg_score": 662
+      },
+      {
+        "univ_id": "wut",
+        "min_score": 635,
+        "min_rank": 4500,
+        "avg_score": 639
+      },
+      {
+        "univ_id": "ccnu",
+        "min_score": 620,
+        "min_rank": 6500,
+        "avg_score": 624
+      }
+    ],
+    "湖北_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 689,
+        "min_rank": 85,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 688,
+        "min_rank": 95,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "whu",
+        "min_score": 658,
+        "min_rank": 1900,
+        "avg_score": 662
+      },
+      {
+        "univ_id": "hust",
+        "min_score": 661,
+        "min_rank": 1700,
+        "avg_score": 665
+      }
+    ],
+    "四川_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 80,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 90,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "sichuan",
+        "min_score": 645,
+        "min_rank": 3000,
+        "avg_score": 649
+      },
+      {
+        "univ_id": "uestc",
+        "min_score": 650,
+        "min_rank": 2500,
+        "avg_score": 654
+      },
+      {
+        "univ_id": "swjtu",
+        "min_score": 625,
+        "min_rank": 5500,
+        "avg_score": 629
+      }
+    ],
+    "四川_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 75,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 85,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "sichuan",
+        "min_score": 648,
+        "min_rank": 2800,
+        "avg_score": 652
+      },
+      {
+        "univ_id": "uestc",
+        "min_score": 653,
+        "min_rank": 2300,
+        "avg_score": 657
+      }
+    ],
+    "湖南_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 85,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 95,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "csu",
+        "min_score": 645,
+        "min_rank": 3000,
+        "avg_score": 649
+      },
+      {
+        "univ_id": "hnu",
+        "min_score": 642,
+        "min_rank": 3500,
+        "avg_score": 646
+      },
+      {
+        "univ_id": "hunnu",
+        "min_score": 610,
+        "min_rank": 7500,
+        "avg_score": 615
+      }
+    ],
+    "湖南_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 80,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 90,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "csu",
+        "min_score": 648,
+        "min_rank": 2800,
+        "avg_score": 652
+      },
+      {
+        "univ_id": "hnu",
+        "min_score": 645,
+        "min_rank": 3300,
+        "avg_score": 649
+      }
+    ],
+    "河北_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 687,
+        "min_rank": 90,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 686,
+        "min_rank": 100,
+        "avg_score": 689
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 676,
+        "min_rank": 400,
+        "avg_score": 679
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 677,
+        "min_rank": 380,
+        "avg_score": 680
+      },
+      {
+        "univ_id": "zju",
+        "min_score": 670,
+        "min_rank": 700,
+        "avg_score": 673
+      },
+      {
+        "univ_id": "buaa",
+        "min_score": 665,
+        "min_rank": 1000,
+        "avg_score": 668
+      }
+    ],
+    "河北_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 689,
+        "min_rank": 85,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 688,
+        "min_rank": 95,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 678,
+        "min_rank": 380,
+        "avg_score": 681
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 679,
+        "min_rank": 360,
+        "avg_score": 682
+      }
+    ],
+    "陕西_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 80,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 90,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "xjtu",
+        "min_score": 655,
+        "min_rank": 2000,
+        "avg_score": 659
+      },
+      {
+        "univ_id": "nwpu",
+        "min_score": 640,
+        "min_rank": 3500,
+        "avg_score": 644
+      },
+      {
+        "univ_id": "xdu",
+        "min_score": 638,
+        "min_rank": 3800,
+        "avg_score": 642
+      },
+      {
+        "univ_id": "snnu",
+        "min_score": 585,
+        "min_rank": 12000,
+        "avg_score": 590
+      }
+    ],
+    "陕西_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 75,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 85,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "xjtu",
+        "min_score": 658,
+        "min_rank": 1900,
+        "avg_score": 662
+      },
+      {
+        "univ_id": "nwpu",
+        "min_score": 643,
+        "min_rank": 3300,
+        "avg_score": 647
+      }
+    ],
+    "重庆_物理类_2024": [
+      {
+        "univ_id": "pku",
+        "min_score": 688,
+        "min_rank": 85,
+        "avg_score": 691
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 687,
+        "min_rank": 95,
+        "avg_score": 690
+      },
+      {
+        "univ_id": "cqu",
+        "min_score": 638,
+        "min_rank": 4000,
+        "avg_score": 642
+      },
+      {
+        "univ_id": "cqupt",
+        "min_score": 585,
+        "min_rank": 12000,
+        "avg_score": 590
+      }
+    ],
+    "重庆_物理类_2025": [
+      {
+        "univ_id": "pku",
+        "min_score": 690,
+        "min_rank": 80,
+        "avg_score": 693
+      },
+      {
+        "univ_id": "thu",
+        "min_score": 689,
+        "min_rank": 90,
+        "avg_score": 692
+      },
+      {
+        "univ_id": "cqu",
+        "min_score": 641,
+        "min_rank": 3800,
+        "avg_score": 645
+      }
+    ],
+    "上海_物理类_2024": [
+      {
+        "univ_id": "thu",
+        "min_score": 698,
+        "min_rank": 80,
+        "avg_score": 701
+      },
+      {
+        "univ_id": "pku",
+        "min_score": 697,
+        "min_rank": 90,
+        "avg_score": 700
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 680,
+        "min_rank": 350,
+        "avg_score": 683
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 681,
+        "min_rank": 340,
+        "avg_score": 684
+      },
+      {
+        "univ_id": "tongji",
+        "min_score": 668,
+        "min_rank": 900,
+        "avg_score": 672
+      },
+      {
+        "univ_id": "ecnu",
+        "min_score": 660,
+        "min_rank": 1500,
+        "avg_score": 664
+      },
+      {
+        "univ_id": "shu",
+        "min_score": 640,
+        "min_rank": 3500,
+        "avg_score": 644
+      }
+    ],
+    "上海_物理类_2025": [
+      {
+        "univ_id": "thu",
+        "min_score": 700,
+        "min_rank": 75,
+        "avg_score": 703
+      },
+      {
+        "univ_id": "pku",
+        "min_score": 699,
+        "min_rank": 85,
+        "avg_score": 702
+      },
+      {
+        "univ_id": "fudan",
+        "min_score": 682,
+        "min_rank": 330,
+        "avg_score": 685
+      },
+      {
+        "univ_id": "sjtu",
+        "min_score": 683,
+        "min_rank": 320,
+        "avg_score": 686
+      },
+      {
+        "univ_id": "tongji",
+        "min_score": 670,
+        "min_rank": 880,
+        "avg_score": 674
+      }
+    ]
+  }
+}

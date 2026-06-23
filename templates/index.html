@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智愿助手 - AI高考志愿填报顾问</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">&#128218;</span>
+                    <span class="logo-text">智愿助手</span>
+                </div>
+                <button id="newChatBtn" class="new-chat-btn" onclick="resetChat()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    新对话
+                </button>
+            </div>
+            <div class="sidebar-body">
+                <div class="sidebar-section">
+                    <div class="section-title">数据库概览</div>
+                    <div class="db-stats" id="dbStats"></div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="section-title">快捷查询</div>
+                    <div class="quick-query" id="quickQuery">
+                        <select id="qProvince"><option value="">省份</option></select>
+                        <select id="qTrack">
+                            <option value="物理类">物理类</option>
+                            <option value="历史类">历史类</option>
+                        </select>
+                        <input type="number" id="qScore" placeholder="分数" min="0" max="750">
+                        <button onclick="quickRecommend()" class="query-btn">查询</button>
+                    </div>
+                </div>
+                <div class="sidebar-section">
+                    <div class="section-title">使用说明</div>
+                    <div class="help-text">
+                        <p>1. 在 .env 中填入你的 DeepSeek API Key</p>
+                        <p>2. 开始对话，告诉 AI 你的分数和选科</p>
+                        <p>3. AI 会根据本地院校数据库给你推荐</p>
+                        <p>4. 所有推荐均基于往年录取数据</p>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="api-status" id="apiStatus">
+                    <span class="status-dot offline"></span>
+                    检查 API Key...
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="main">
+            <div class="chat-header">
+                <button class="menu-toggle" onclick="toggleSidebar()">&#9776;</button>
+                <div class="header-title">
+                    <h1>智愿助手</h1>
+                    <span class="header-subtitle">AI 高考志愿填报顾问</span>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" onclick="resetChat()" title="新对话">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="welcome-message">
+                    <div class="welcome-icon">&#128218;</div>
+                    <h2>你好！我是智愿助手</h2>
+                    <p>我是你的专属高考志愿填报顾问。请告诉我你的情况，我来帮你找到最适合的大学！</p>
+                    <div class="welcome-hints">
+                        <div class="hint-card" onclick="sendQuickMessage('我考了600分，选的是物理类')">
+                            <span class="hint-icon">&#128202;</span>
+                            <span>我是物理类考生</span>
+                        </div>
+                        <div class="hint-card" onclick="sendQuickMessage('我是历史类考生，想学法律')">
+                            <span class="hint-icon">&#128218;</span>
+                            <span>我想学文科专业</span>
+                        </div>
+                        <div class="hint-card" onclick="sendQuickMessage('你能帮我介绍一下报志愿的流程吗')">
+                            <span class="hint-icon">&#128161;</span>
+                            <span>报志愿流程介绍</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <div class="input-wrapper">
+                    <textarea id="messageInput" rows="1" placeholder="输入你的问题...（如：我考了650分，广东物理类）" onkeydown="handleKeyDown(event)"></textarea>
+                    <button id="sendBtn" onclick="sendMessage()" class="send-btn" disabled>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    基于 DeepSeek 智能引擎 &#8226; 本地院校数据库 &#8226; 仅供参考
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
