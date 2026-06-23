@@ -1,0 +1,5 @@
+DeepSeek API key found: sk-d7de7...
+Database loaded: 62 universities, 13 provinces
+Starting server at http://127.0.0.1:5000
+ * Serving Flask app 'app'
+ * Debug mode: on
